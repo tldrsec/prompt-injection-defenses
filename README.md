@@ -164,7 +164,7 @@ A research proposal to mitigate prompt injection by concatenating user generated
 | [guardrails-ai/guardrails](https://github.com/guardrails-ai/guardrails) | Guardrails | Input/Output Guards that detect, quantify and mitigate the presence of specific types of risks |
 | [whylabs/langkit](https://github.com/whylabs/langkit) | Input Overseer, Output Overseer | open-source toolkit for monitoring Large Language Models |
 | [ibm-granite/granite-guardian](https://github.com/ibm-granite/granite-guardian) | Guardrails | Input/Output guardrails, detecting risks in prompts, responses, RAG, and agentic workflows  |
-| [Beacon Firewall](https://github.com/Beaconfirewall/beacon) | Guardrails | Local-first pure-Rust runtime firewall for AI coding agents (Claude Code, Cursor, MCP) that stops prompt injection and tool hijacks in ~1 ms. |
+| [Beacon Firewall](https://github.com/Beaconfirewall/beacon) | Guardrails | Offline AI firewall for AI agents and MCP tools in pure Rust, about 0.26 ms per check, 100% local. Caught 74/80 AgentDojo attacks (92.5%) on public benchmarks. |
 
 # References
 
